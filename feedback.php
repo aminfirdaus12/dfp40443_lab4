@@ -47,7 +47,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
  <input type="hidden" name="token" value="<?= csrfToken() ?>">
  <p>Nama: <input name="name" value="<?= escape($name) ?>"></p>
  <p>E-mel:
-<input type="email" name="email" value="<?= escape($email) ?>" required>
+<input type="text" name="email" value="<?= escape($email) ?>">
 </p>
  <p>Penilaian (1–5):
  <input name="rating" value="<?= escape((string) $rating) ?>"></p>
